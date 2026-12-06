@@ -37,6 +37,12 @@ layout: default
     </div>
   </div>
 
+  {% if page.deck %}
+  <div class="container">
+    {% include deck-viewer.html deck=page.deck %}
+  </div>
+  {% endif %}
+
   {% if page.gallery.size > 0 %}
   <div class="container">
     <h2 class="gallery-heading">Gallery</h2>

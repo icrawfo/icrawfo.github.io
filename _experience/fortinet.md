@@ -30,8 +30,8 @@ gallery: []
 
 ## The Role
 
-I'm a Project Management Intern on an 8-person team at Fortinet's Vancouver
-office, working under a manager on assigned projects rather than in a
+I was a Project Management Intern on an 8-person team at Fortinet's Vancouver
+office from June to September 2026, working under a manager on assigned projects rather than in a
 self-directed capacity. The team's day-to-day was spread across close to 100
 spreadsheets that had grown organically over time &mdash; overlapping
 trackers, siloed between sub-teams, with no single place to find anything.

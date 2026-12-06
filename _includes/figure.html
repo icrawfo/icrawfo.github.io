@@ -1,0 +1,11 @@
+{%- comment -%}
+  Inline photo for project write-ups.
+  Usage: {% include figure.html src="/assets/images/a.jpg" caption="..." %}
+  Side-by-side pair: add src2="/assets/images/b.jpg" (optionally alt2).
+{%- endcomment -%}
+<figure class="prose-figure{% if include.src2 %} prose-figure--pair{% endif %}{% if include.landscape %} prose-figure--landscape{% endif %}">
+<div class="prose-figure-media"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.caption | strip_html }}" loading="lazy">{% if include.src2 %}<img src="{{ include.src2 | relative_url }}" alt="{{ include.alt2 | default: include.caption | strip_html }}" loading="lazy">{% endif %}</div>
+{%- if include.caption %}
+<figcaption>{{ include.caption }}</figcaption>
+{%- endif %}
+</figure>
