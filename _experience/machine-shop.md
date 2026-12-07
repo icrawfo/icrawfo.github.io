@@ -61,7 +61,7 @@ HAAS CNC mill.
 
 ## Teaching
 
-I support around 50+ students a week across two 12-person manufacturing
+I support 50+ students a week across two 12-person manufacturing
 course sections I see every morning, plus walk-in students working on their
 own projects. I played a lead role in commissioning the shop's HAAS CNC and
 building out its CAM programming training, which is now part of how students
