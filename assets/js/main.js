@@ -24,6 +24,48 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
+  // Copy the email address, for visitors without a mail app
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    var label = btn.querySelector('span');
+    var original = label.textContent;
+    btn.addEventListener('click', function () {
+      var done = function (text) {
+        label.textContent = text;
+        setTimeout(function () { label.textContent = original; }, 2000);
+      };
+      // Older copy method; if that is blocked too, the address stays selected
+      var fallback = function () {
+        var link = document.querySelector('.contact-email');
+        if (link) { window.getSelection().selectAllChildren(link); }
+        done(document.execCommand('copy') ? 'Copied' : 'Email selected');
+      };
+      if (!navigator.clipboard) { fallback(); return; }
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')).then(function () { done('Copied'); }, fallback);
+    });
+  });
+
+  // Mark the section being read in the page contents
+  var tocItems = [];
+  document.querySelectorAll('.toc a').forEach(function (a) {
+    var target = document.getElementById(a.getAttribute('href').slice(1));
+    if (target) { tocItems.push({ link: a, target: target }); }
+  });
+  if (tocItems.length) {
+    var markToc = function () {
+      var active = tocItems[0];
+      tocItems.forEach(function (item) {
+        if (item.target.getBoundingClientRect().top < 200) { active = item; }
+      });
+      tocItems.forEach(function (item) {
+        if (item === active) { item.link.setAttribute('aria-current', 'true'); }
+        else { item.link.removeAttribute('aria-current'); }
+      });
+    };
+    markToc();
+    window.addEventListener('scroll', markToc, { passive: true });
+    window.addEventListener('hashchange', markToc);
+  }
+
   // Escape closes the mobile menu
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && document.body.classList.contains('nav-open')) {

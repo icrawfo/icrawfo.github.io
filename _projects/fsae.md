@@ -117,7 +117,7 @@ The chassis went through its Critical Design Review in October 2026. The full
 deck is embedded [further down this page](#design-review) if you want every
 slide; the highlights are below.
 
-{% include figure.html src="/assets/images/fsae-spectre-cad-iso.jpg" caption="The 2026&ndash;27 chassis (Spectre) in CAD: 4130 chromoly, 83.2&nbsp;in long, with a 38.5&nbsp;in main hoop and a raised square-tube front bulkhead." %}
+{% include figure.html src="/assets/images/fsae-spectre-cad-iso.jpg" width="1431" height="1083" caption="The 2026&ndash;27 chassis (Spectre) in CAD: 4130 chromoly, 83.2&nbsp;in long, with a 38.5&nbsp;in main hoop and a raised square-tube front bulkhead." %}
 
 ## Design targets
 
@@ -190,7 +190,7 @@ We also moved geometry prep from SpaceClaim to Ansys Discovery. Unless noted,
 every comparison on this page uses the same corrected setup, so the
 percentages are apples to apples.
 
-{% include figure.html src="/assets/images/fsae-spectre-fea-axial.jpg" caption="Axial force in every member of Spectre under the torsional rigidity load case (ANSYS Mechanical, 1D beam model)." %}
+{% include figure.html src="/assets/images/fsae-spectre-fea-axial.jpg" width="1746" height="1077" caption="Axial force in every member of Spectre under the torsional rigidity load case (ANSYS Mechanical, 1D beam model)." %}
 
 ## Design decisions
 
@@ -210,7 +210,7 @@ The engine's contribution to chassis TR went from 86 to
 238&nbsp;ft&middot;lbf/deg &mdash; nearly 2.8&times; &mdash; taking the full
 chassis from 1,235&nbsp;ft&middot;lbf/deg without the engine to 1,473 with it.
 
-{% include figure.html src="/assets/images/fsae-spectre-engine-mounts-cad.jpg" caption="The engine packaged in the new mount layout, loaded through the lower front mounts and the differential carrier." %}
+{% include figure.html src="/assets/images/fsae-spectre-engine-mounts-cad.jpg" width="1050" height="792" caption="The engine packaged in the new mount layout, loaded through the lower front mounts and the differential carrier." %}
 
 ### Trade studies
 
@@ -233,7 +233,7 @@ side in the same model:
   was worth +21.5% but cost a pound and powertrain packaging space, so we
   raised the braces and brought them as close together as packaging allows.
 
-{% include figure.html src="/assets/images/fsae-spectre-mhb-comparison.jpg" caption="Main hoop brace study: original, closer together, and V-shaped. This study used its own setup, so only the percentage changes are comparable." %}
+{% include figure.html src="/assets/images/fsae-spectre-mhb-comparison.jpg" width="1536" height="671" caption="Main hoop brace study: original, closer together, and V-shaped. This study used its own setup, so only the percentage changes are comparable." %}
 
 Smaller changes rounded it out: a bent shoulder-harness bar 3.39&nbsp;in
 behind the main hoop to move the driver back an inch (partly given back when
@@ -295,7 +295,7 @@ and our Structural Equivalency Spreadsheet (SES) was approved earlier than
 ever too &mdash; we submitted it just 10 days after the submission window
 opened.
 
-{% include figure.html src="/assets/images/fsae-spectre-chassis-on-fixture.jpg" caption="The welded Spectre chassis on the fixture table: 59.6&nbsp;lb before tabs." %}
+{% include figure.html src="/assets/images/fsae-spectre-chassis-on-fixture.jpg" width="1800" height="1350" caption="The welded Spectre chassis on the fixture table: 59.6&nbsp;lb before tabs." %}
 
 {% include figure.html src="/assets/images/fsae-spectre-weld-closeup.jpg" src2="/assets/images/fsae-spectre-welding-node.jpg" caption="A finished node on the fixture (left) and welding a cluster where several tubes meet (right)." %}
 

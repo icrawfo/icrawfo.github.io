@@ -23,7 +23,6 @@
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
-  scroll-behavior: smooth;
   scroll-padding-top: 88px;
   -webkit-text-size-adjust: 100%;
 }
@@ -56,7 +55,6 @@ strong { font-weight: 600; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
   ::view-transition-old(root),
   ::view-transition-new(root) { animation: none; }
@@ -428,7 +426,12 @@ strong { font-weight: 600; }
   }
 }
 
-.contact { padding-bottom: 96px; }
+.contact {
+  margin-top: 96px;
+  padding: 96px 0;
+  border-top: 1px solid var(--line);
+  background: var(--card);
+}
 
 .contact-inner {
   display: flex;
@@ -436,9 +439,23 @@ strong { font-weight: 600; }
   justify-content: space-between;
   gap: 48px;
 
-  h2 { max-width: 640px; font-size: 32px; }
+  h2 { max-width: 680px; font-size: 32px; }
   p { margin-top: 12px; color: var(--text-2); }
 }
+
+.contact-email {
+  display: inline-block;
+  margin-top: 16px;
+  font: 400 18px/28px var(--mono);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+
+  &:hover { color: var(--accent); }
+}
+
+.contact-links .btn { min-width: 136px; }
 
 .contact-links { display: flex; flex-wrap: wrap; flex: none; gap: 12px; }
 
@@ -557,7 +574,49 @@ strong { font-weight: 600; }
 
 .entry-tagline { max-width: 640px; color: var(--text-2); font-size: 20px; line-height: 30px; }
 
-.entry-body { padding: 64px 0; }
+// Contents on the left, write-up on the right, figures at full column width
+.entry-body {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 72px;
+  padding: 64px 0;
+
+  .prose { max-width: none; }
+  .prose > :not(figure) { max-width: 760px; }
+  .prose > p, .prose > ul { font-size: 18px; line-height: 30px; }
+}
+
+.toc {
+  position: sticky;
+  top: 96px;
+  align-self: start;
+
+  ul { margin: 0; padding: 0; list-style: none; border-left: 1px solid var(--line); }
+
+  a {
+    display: block;
+    margin-left: -1px;
+    padding: 6px 0 6px 16px;
+    border-left: 1px solid transparent;
+    color: var(--text-3);
+    font-size: 14px;
+    line-height: 20px;
+    transition: color 0.16s var(--ease), border-color 0.16s var(--ease);
+
+    &:hover { color: var(--text); }
+    &[aria-current] { color: var(--text); border-left-color: var(--accent); }
+  }
+}
+
+.prose .resume-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+
+  p { max-width: 640px; margin: 0; color: var(--text-2); }
+  .btn { flex: none; white-space: nowrap; }
+}
 
 .gallery {
   padding-top: 64px;
@@ -611,7 +670,7 @@ figcaption { color: var(--text-3); font-size: 14px; line-height: 20px; }
   margin: 32px 0 40px;
 
   .prose-figure-media { display: grid; gap: 12px; }
-  img { width: 100%; border-radius: 12px; background: var(--raised); }
+  img { width: 100%; height: auto; border-radius: 12px; background: var(--raised); }
 }
 
 .prose-figure--pair .prose-figure-media {
@@ -782,6 +841,8 @@ figcaption { color: var(--text-3); font-size: 14px; line-height: 20px; }
   .contact-inner { flex-direction: column; align-items: flex-start; gap: 24px; }
   .hero-inner { grid-template-columns: 1fr; gap: 24px; }
   .job { grid-template-columns: 1fr 200px; }
+  .entry-body { grid-template-columns: minmax(0, 1fr); }
+  .toc { display: none; }
   .job > .meta { grid-column: 1 / -1; margin-bottom: -24px; }
   .page-split { grid-template-columns: 1fr; gap: 40px; }
   .page-photo { position: static; order: -1; }
@@ -833,7 +894,7 @@ figcaption { color: var(--text-3); font-size: 14px; line-height: 20px; }
   .stat dd { font-size: 24px; line-height: 32px; }
 
   .section { padding-top: 72px; }
-  .contact { padding-bottom: 72px; }
+  .contact { margin-top: 72px; padding: 72px 0; }
   .section-heading { margin-bottom: 24px; font-size: 28px; }
   .contact-inner h2 { font-size: 28px; }
 
@@ -844,6 +905,8 @@ figcaption { color: var(--text-3); font-size: 14px; line-height: 20px; }
   .entry-intro { grid-template-columns: 1fr; gap: 24px; }
   .entry-tagline { font-size: 18px; line-height: 28px; }
   .entry-body { padding: 48px 0; }
+  .entry-body .prose > p, .entry-body .prose > ul { font-size: 17px; line-height: 28px; }
+  .prose .resume-intro { flex-direction: column; align-items: flex-start; gap: 24px; }
   .skills-row { grid-template-columns: 1fr; gap: 8px; }
   .prose .tr-chart { padding: 20px 16px; }
   .resume-embed iframe { height: 560px; }

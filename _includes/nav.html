@@ -10,7 +10,7 @@
       <a href="{{ '/' | relative_url }}#experience">Experience</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
       <a href="{{ '/resume/' | relative_url }}"{% if page.url == '/resume/' %} aria-current="page"{% endif %}>Resume</a>
-      <a href="mailto:{{ site.email }}" class="nav-cta">Contact</a>
+      <a href="{{ '/' | relative_url }}#contact" class="nav-cta">Contact</a>
     </nav>
   </div>
 </header>

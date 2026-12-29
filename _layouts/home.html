@@ -91,14 +91,15 @@ layout: default
   </div>
 </section>
 
-<section class="section contact">
+<section id="contact" class="section contact">
   <div class="container contact-inner">
     <div>
       <h2>Open to mechanical and aerospace design and manufacturing roles, especially in motorsports</h2>
       <p>Based in Irvine, CA, open to relocation</p>
+      <a class="contact-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
     </div>
     <div class="contact-links">
-      <a href="mailto:{{ site.email }}" class="btn btn-primary">Email me</a>
+      <button type="button" class="btn btn-primary" data-copy="{{ site.email }}"><span aria-live="polite">Copy email</span></button>
       <a href="{{ '/assets/files/Ian_Crawford_Resume.pdf' | relative_url }}" class="btn btn-ghost" download>Download resume</a>
     </div>
   </div>
