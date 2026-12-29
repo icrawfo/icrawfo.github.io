@@ -2,7 +2,20 @@
 layout: default
 ---
 <article class="entry">
-  <div class="container">
+  <div class="container entry-layout">
+    {% assign parts = content | split: '<h2 id="' %}
+    <nav class="toc" aria-label="On this page">
+      <ul>
+        {% for part in parts offset: 1 %}
+        {% assign id = part | split: '"' | first %}
+        {% assign label = part | split: '</h2>' | first | split: '">' | last %}
+        <li><a href="#{{ id }}">{{ label }}</a></li>
+        {% endfor %}
+        {% if page.deck %}<li><a href="#design-review">Design review slides</a></li>{% endif %}
+        {% if page.gallery.size > 0 %}<li><a href="#gallery">Gallery</a></li>{% endif %}
+      </ul>
+    </nav>
+    <div class="entry-main">
     <header class="entry-header">
       <a href="{{ '/' | relative_url }}#{% if page.type == 'project' %}projects{% else %}experience{% endif %}" class="back-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>{% if page.type == 'project' %}Projects{% else %}Experience{% endif %}</a>
       <h1>{{ page.title }}</h1>
@@ -24,22 +37,8 @@ layout: default
     </dl>
     {% endif %}
 
-    {% assign parts = content | split: '<h2 id="' %}
-    <div class="entry-body">
-      <nav class="toc" aria-label="On this page">
-        <ul>
-          {% for part in parts offset: 1 %}
-          {% assign id = part | split: '"' | first %}
-          {% assign label = part | split: '</h2>' | first | split: '">' | last %}
-          <li><a href="#{{ id }}">{{ label }}</a></li>
-          {% endfor %}
-          {% if page.deck %}<li><a href="#design-review">Design review slides</a></li>{% endif %}
-          {% if page.gallery.size > 0 %}<li><a href="#gallery">Gallery</a></li>{% endif %}
-        </ul>
-      </nav>
-      <div class="prose">
-        {{ content }}
-      </div>
+    <div class="prose entry-body">
+      {{ content }}
     </div>
 
     {% if page.deck %}
@@ -59,5 +58,6 @@ layout: default
       </div>
     </section>
     {% endif %}
+    </div>
   </div>
 </article>
