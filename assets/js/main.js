@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', function () {
     links.querySelectorAll('a').forEach(function (a) {
       a.addEventListener('click', function () {
         document.body.classList.remove('nav-open');
+        toggle.setAttribute('aria-expanded', false);
       });
     });
   }
@@ -23,20 +24,14 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
-  var reveals = document.querySelectorAll('.entry-card, .stat, .skills-group');
-  if ('IntersectionObserver' in window && reveals.length) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15 });
-    reveals.forEach(function (el) { io.observe(el); });
-  } else {
-    reveals.forEach(function (el) { el.classList.add('is-visible'); });
-  }
+  // Escape closes the mobile menu
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && document.body.classList.contains('nav-open')) {
+      document.body.classList.remove('nav-open');
+      toggle.setAttribute('aria-expanded', false);
+      toggle.focus();
+    }
+  });
 
   // Slide-deck viewer
   document.querySelectorAll('[data-deck]').forEach(function (deck) {

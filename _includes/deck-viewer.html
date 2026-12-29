@@ -2,14 +2,14 @@
 {%- assign base = deck.path | relative_url -%}
 <section class="deck" id="design-review" data-deck data-deck-base="{{ base }}" data-deck-count="{{ deck.count }}">
   <div class="deck-head">
-    <h2 class="gallery-heading">{{ deck.title }}</h2>
+    <h2>{{ deck.title }}</h2>
     {% if deck.subtitle %}<p class="deck-sub">{{ deck.subtitle }}</p>{% endif %}
   </div>
 
   <div class="deck-stage" data-deck-stage tabindex="0" aria-roledescription="carousel" aria-label="{{ deck.title }} slides">
     <img class="deck-slide" src="{{ base }}slide-01.jpg" alt="{{ deck.title }}, slide 1 of {{ deck.count }}" data-deck-img width="1600" height="901">
-    <button type="button" class="deck-nav deck-nav--prev" data-deck-prev aria-label="Previous slide">&#8249;</button>
-    <button type="button" class="deck-nav deck-nav--next" data-deck-next aria-label="Next slide">&#8250;</button>
+    <button type="button" class="deck-nav deck-nav--prev" data-deck-prev aria-label="Previous slide"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <button type="button" class="deck-nav deck-nav--next" data-deck-next aria-label="Next slide"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
   </div>
 
   <div class="deck-controls">

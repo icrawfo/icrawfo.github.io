@@ -1,14 +1,22 @@
 ---
 layout: default
 ---
-<div class="page-wrap">
-  <div class="container">
-    <header class="page-header">
-      <h1>{{ page.title }}</h1>
-      {% if page.subtitle %}<p class="page-subtitle">{{ page.subtitle }}</p>{% endif %}
-    </header>
+<div class="container page">
+  <header class="page-header">
+    <h1>{{ page.heading | default: page.title }}</h1>
+  </header>
+  {% if page.photo %}
+  <div class="page-split">
     <div class="prose">
       {{ content }}
     </div>
+    <div class="page-photo">
+      {% include media.html src=page.photo alt=page.photo_alt ratio="4 / 5" loading="eager" %}
+    </div>
   </div>
+  {% else %}
+  <div class="prose prose--wide">
+    {{ content }}
+  </div>
+  {% endif %}
 </div>

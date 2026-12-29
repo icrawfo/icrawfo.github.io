@@ -3,28 +3,24 @@ layout: entry
 type: project
 order: 2
 title: UCI Rocket Project Solids
-role: Propulsion &amp; Manufacturing Member
+role: Propulsion &amp; manufacturing member
 org: UCI Rocket Project Solids
 dates: May 2025 &ndash; Mar 2026
-location: Irvine, CA &middot; 30-Member Team
+location: Irvine, CA &middot; 30-member team
 tagline: >-
   Built the manufacturing process for a high-power rocket's graphite nozzles
-  and aluminum motor hardware &mdash; processes the team still runs today.
-card_placeholder: >-
-  Graphite nozzle on the lathe mid-machining, or a row of finished nozzles
-  laid out together.
+  and aluminum motor hardware. The team still runs it today.
+card_alt: Three machined graphite nozzles side by side
 card_image: /assets/images/rocket-nozzles-three.jpg
-hero_placeholder: >-
-  Wide shot of the motor assembly (case, nozzle, carrier rings) laid out on
-  a bench, or the rocket on the pad/in flight if available. 21:9 crop.
+hero_alt: A team member in a UCI Rocket Project hoodie watching the launch pad at night
 hero_image: /assets/images/rocket-night-launch-pad.jpg
 stats:
   - value: "4"
-    label: Graphite Nozzles Machined
+    label: Graphite nozzles machined
   - value: "0.03&Prime;"
-    label: Classification Nozzle Center-Bore Tolerance
+    label: Classification nozzle center-bore tolerance
   - value: "&sim;3,000 N"
-    label: Motor Average Thrust (N-Class APCP)
+    label: Motor average thrust, N-class APCP
   - value: Top 20
     label: Finish at IREC
 gallery:
@@ -57,7 +53,7 @@ gallery:
       Static-fire test footage &mdash; motor lit, full burn.
 ---
 
-## The Team
+## The team
 
 UCI Rocket Project Solids designs, builds, and launches high-power solid
 rocket motors, competing at IREC (Intercollegiate Rocket Engineering
@@ -65,7 +61,7 @@ Competition). I joined as a propulsion and manufacturing contributor in May
 2025, working mainly on motor hardware, and also helped with outreach and
 videography for the team's Instagram.
 
-## What I Built
+## What I built
 
 I designed and ran the manufacturing process for the team's graphite motor
 nozzles and the 6061-aluminum motor cases and carrier rings. Graphite is

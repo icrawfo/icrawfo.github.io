@@ -8,23 +8,19 @@ org: UCI Undergraduate Machine Shop
 dates: Jan 2026 &ndash; Present
 location: Irvine, CA
 tagline: >-
-  The only undergraduate certified to run UCI's HAAS CNC &mdash; teaching,
-  machining for research labs, and keeping the shop running.
-card_placeholder: >-
-  Ian at the HAAS CNC control panel, or a shot of him helping a student at
-  the Bridgeport mill.
+  The only undergraduate certified to run UCI's HAAS CNC. I teach, machine
+  parts for research labs, and keep the shop running.
+card_alt: The shop's HAAS CNC mill mid-cut, covered in aluminum chips
 card_image: /assets/images/machine-shop-haas-chips.jpg
-hero_placeholder: >-
-  Wide shot of the machine shop floor &mdash; HAAS, Bridgeports, and lathes
-  visible &mdash; ideally with some activity in frame.
+hero_alt: A round part held in a rotary indexer on a Bridgeport mill
 hero_image: /assets/images/machine-shop-bridgeport-indexer.jpg
 stats:
   - value: Sole
-    label: Undergraduate HAAS-Certified Operator/Programmer at UCI
+    label: Undergraduate certified to operate and program UCI's HAAS
   - value: "50+"
-    label: Students Supported Weekly
+    label: Students supported weekly
   - value: "15+"
-    label: Faculty/Research Projects Machined Since Jan 2026
+    label: Faculty and research projects machined since Jan 2026
 gallery:
   - image: /assets/images/machine-shop-haas-chips.jpg
     caption: >-
@@ -51,7 +47,7 @@ gallery:
       Another custom aluminum bracket machined for a research request.
 ---
 
-## The Role
+## The role
 
 I work in UC Irvine's undergraduate machine shop as a manufacturing
 engineering intern and teaching assistant, splitting time between running the
@@ -67,7 +63,7 @@ own projects. I played a lead role in commissioning the shop's HAAS CNC and
 building out its CAM programming training, which is now part of how students
 in the shop learn CAM.
 
-## Research & Production Work
+## Research & production work
 
 Since January 2026 I've machined parts for 15+ faculty and graduate research
 projects &mdash; mostly custom brackets and test fixtures for labs that don't

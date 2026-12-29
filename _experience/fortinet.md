@@ -6,29 +6,25 @@ title: Fortinet
 role: Project Management Intern
 org: Fortinet
 dates: Jun 2026 &ndash; Sep 2026
-location: Vancouver, BC, Canada &middot; 8-Person Team
+location: Vancouver, BC, Canada &middot; 8-person team
 tagline: >-
   Built an internal search tool that cut a 10&ndash;20 minute data lookup
-  down to under 15 seconds, still in daily use by the team.
-card_placeholder: >-
-  A clean shot of Ian at a desk/workstation, or a screenshot/mockup of the
-  search tool interface (redact anything confidential).
+  to under 15 seconds. The team still uses it daily.
+card_alt: Ian at the reception desk of Fortinet's Vancouver office
 card_image: /assets/images/fortinet-reception.jpg
-hero_placeholder: >-
-  Wide shot of the Vancouver office or team space, or a clean abstract shot
-  representing the internal tooling work (screenshot, whiteboard, etc.).
+hero_alt: Ian at the reception desk of Fortinet's Vancouver office
 hero_image: /assets/images/fortinet-reception.jpg
 stats:
   - value: "~100"
-    label: Spreadsheets Unified Into One Search Tool
+    label: Spreadsheets unified into one search tool
   - value: "10&ndash;20 min &rarr; 15 sec"
-    label: Typical Lookup Time
+    label: Typical lookup time
   - value: Weekly
-    label: Executive Status Reports Authored
+    label: Executive status reports authored
 gallery: []
 ---
 
-## The Role
+## The role
 
 I was a Project Management Intern on an 8-person team at Fortinet's Vancouver
 office from June to September 2026, working under a manager on assigned projects rather than in a
@@ -36,7 +32,7 @@ self-directed capacity. The team's day-to-day was spread across close to 100
 spreadsheets that had grown organically over time &mdash; overlapping
 trackers, siloed between sub-teams, with no single place to find anything.
 
-## What I Built
+## What I built
 
 The main thing I shipped was an internal search tool that unifies those ~100
 spreadsheets into one place. It's used daily by my team and by multiple

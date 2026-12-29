@@ -1,27 +1,20 @@
 ---
 layout: page
 title: About
+heading: I like motorsports because the car is either faster or it isn&rsquo;t
+photo: /assets/images/ian-portrait-speedway.jpg
+photo_alt: Ian and two teammates with the FSAE car at Michigan International Speedway
 description: >-
   Ian Crawford is a Mechanical & Aerospace Engineering student at UC Irvine,
   Chassis Lead for Anteater Formula Racing, aiming for a career in
   motorsports design engineering.
 ---
 
-<!-- TODO(Ian): this page is a first draft built only from confirmed facts.
-     Send me answers to the questions below and I'll expand it:
-     1. Where are you from / what's your background story into engineering?
-     2. What got you into motorsports specifically, and when?
-     3. Why the ME + AE double major, rather than just one?
-     4. Any badminton achievements worth naming (level competed at, results)?
-     5. A photo of you for this page? -->
-
-{% include media-placeholder.html src="/assets/images/ian-portrait-speedway.jpg" alt="Ian at Michigan International Speedway with the FSAE car during competition" caption="Portrait of Ian — at the FSAE car, in the machine shop, or a clean headshot. This photo carries the whole page." ratio="1x1" size="hero" %}
-
-Ian Crawford is a Mechanical and Aerospace Engineering double-major at UC
-Irvine (Class of 2028), currently serving as Chassis Lead for Anteater
+I'm a mechanical and aerospace engineering double major at UC
+Irvine (class of 2028) and Chassis Lead for Anteater
 Formula Racing, the school's 45-member Formula SAE team.
 
-## What I Do
+## What I do
 
 Most of my time goes to the intersection of design and manufacturing &mdash;
 I run FEA validation and structural design in ANSYS Mechanical, then build
@@ -32,7 +25,7 @@ chassis by hand. That combination &mdash; owning a part from CAD through FEA
 through the weld itself &mdash; is what I want to keep doing at a higher
 level in industry.
 
-## Where I'm Headed
+## Where I'm headed
 
 What draws me to motorsports is the competitive nature of it &mdash; there's
 an immediate, honest answer to whether an idea worked: the car is faster or
@@ -40,12 +33,12 @@ it isn't. I want a career built around developing new concepts and pushing
 the limits of how fast a car can go, and chasing that is what's pointing me
 toward motorsports.
 
-## Beyond the Shop
+## Beyond the shop
 
 I was a competitive badminton player before college. These days it's a hobby
 rather than a competitive pursuit, but the discipline of training for
 something that specific hasn't really left.
 
-## Work Authorization
+## Work authorization
 
 I'm authorized to work in the U.S. under F-1 status (CPT/OPT eligible).

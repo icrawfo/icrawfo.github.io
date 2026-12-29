@@ -1,64 +1,49 @@
 ---
 layout: default
 ---
-<article class="entry entry--{{ page.type }}">
-  <header class="entry-hero">
-    <div class="container">
-      <p class="entry-kicker">{{ page.type | capitalize }}{% if page.dates %} &middot; {{ page.dates }}{% endif %}</p>
-      <h1 class="entry-title">{{ page.title }}</h1>
-      <p class="entry-role">{{ page.role }}{% if page.org %} &mdash; {{ page.org }}{% endif %}</p>
-      {% if page.tagline %}<p class="entry-tagline">{{ page.tagline }}</p>{% endif %}
-      {% if page.location %}<p class="entry-meta">{{ page.location }}</p>{% endif %}
-    </div>
-  </header>
-
-  {% if page.hero_placeholder or page.hero_image %}
+<article class="entry">
   <div class="container">
-    {% include media-placeholder.html src=page.hero_image caption=page.hero_placeholder ratio="16x9" size="hero" %}
-  </div>
-  {% endif %}
-
-  {% if page.stats %}
-  <div class="stats-band">
-    <div class="container stats-grid">
-      {% for stat in page.stats %}
-      <div class="stat">
-        <p class="stat-value">{{ stat.value }}</p>
-        <p class="stat-label">{{ stat.label }}</p>
+    <header class="entry-header">
+      <a href="{{ '/' | relative_url }}#{% if page.type == 'project' %}projects{% else %}experience{% endif %}" class="back-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>{% if page.type == 'project' %}Projects{% else %}Experience{% endif %}</a>
+      <h1>{{ page.title }}</h1>
+      <div class="entry-intro">
+        <p class="entry-tagline">{{ page.tagline }}</p>
+        <p class="meta">{{ page.role }}{% if page.org and page.org != page.title %}, {{ page.org }}{% endif %}<br>{{ page.dates }}<br>{{ page.location }}</p>
       </div>
-      {% endfor %}
-    </div>
-  </div>
-  {% endif %}
+    </header>
 
-  <div class="container">
+    {% if page.hero_image %}
+    {% include media.html src=page.hero_image alt=page.hero_alt ratio="16 / 9" loading="eager" %}
+    {% endif %}
+
+    {% if page.stats %}
+    <dl class="stats">
+      {% for stat in page.stats %}
+      <div class="stat"><dt>{{ stat.label }}</dt><dd>{{ stat.value }}</dd></div>
+      {% endfor %}
+    </dl>
+    {% endif %}
+
     <div class="prose entry-body">
       {{ content }}
     </div>
-  </div>
 
-  {% if page.deck %}
-  <div class="container">
+    {% if page.deck %}
     {% include deck-viewer.html deck=page.deck %}
-  </div>
-  {% endif %}
+    {% endif %}
 
-  {% if page.gallery.size > 0 %}
-  <div class="container">
-    <h2 class="gallery-heading">Gallery</h2>
-    <div class="gallery-grid">
-      {% for item in page.gallery %}
-      {% include media-placeholder.html src=item.image video=item.video poster=item.poster caption=item.caption ratio="4x3" size="gallery" %}
-      {% endfor %}
-    </div>
-  </div>
-  {% endif %}
-
-  <div class="container entry-back">
-    {% if page.type == "project" %}
-    <a href="{{ '/' | relative_url }}#projects" class="back-link">&larr; All Projects</a>
-    {% else %}
-    <a href="{{ '/' | relative_url }}#experience" class="back-link">&larr; All Experience</a>
+    {% if page.gallery.size > 0 %}
+    <section class="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        {% for item in page.gallery %}
+        <figure>
+          {% include media.html src=item.image video=item.video poster=item.poster alt=item.caption ratio="4 / 3" %}
+          <figcaption>{{ item.caption }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    </section>
     {% endif %}
   </div>
 </article>

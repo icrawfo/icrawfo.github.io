@@ -2,34 +2,30 @@
 layout: entry
 type: project
 order: 1
-title: FSAE
+title: Formula SAE chassis
+featured: true
 role: Chassis Lead
 org: Anteater Formula Racing
 dates: May 2025 &ndash; Present
-location: Irvine, CA &middot; 45-Member Team &middot; 6-Person Chassis Subteam
+location: Irvine, CA &middot; 45-member team, 6-person chassis subteam
 tagline: >-
-  Leading chassis design, FEA validation, and manufacturing for UC Irvine's
-  Formula SAE team &mdash; plus the brakes and powertrain fabrication that
-  comes with it.
-card_placeholder: >-
-  Close-up 3/4 shot of the bare welded chassis on the fixture table, good side
-  lighting to show weld beads and tube geometry.
+  I lead chassis design, FEA validation, and manufacturing for UC Irvine's
+  Formula SAE team, and build much of the brakes and powertrain hardware too.
+card_alt: The bare welded chassis from last season on the fixture table
 card_image: /assets/images/fsae-chassis-fixture.jpg
-hero_placeholder: >-
-  Wide, well-lit shot of the full chassis (welded or on the fixture table),
-  or the complete car in the paddock/on track. 21:9 crop works best here.
+hero_alt: The Anteater Formula Racing team lifting car 54 at FSAE Michigan
 hero_image: /assets/images/fsae-team-car-lift.jpg
 stats:
   - value: "59.6 lb"
-    label: Welded Chassis Weight (No Tabs)
+    label: Welded chassis weight, no tabs
   - value: "1,473"
-    label: ft&middot;lbf/deg Torsional Rigidity (Up 43% YoY)
+    label: ft&middot;lbf/deg torsional rigidity in FEA, up 43% vs last season
   - value: "10 days"
-    label: From SES Opening to Submission (Earliest Approval Ever)
+    label: From SES opening to submission, the team's earliest approval
   - value: "51st"
-    label: Overall Finish, FSAE Michigan
+    label: Overall at FSAE Michigan last season
 deck:
-  title: Chassis Critical Design Review
+  title: Chassis critical design review
   subtitle: >-
     The full 54-slide Critical Design Review for the 2026&ndash;27 chassis
     (Spectre), October 2026 &mdash; design targets, FEA setup, every trade
@@ -92,7 +88,7 @@ gallery:
       Engineering Lab.
 ---
 
-## The Program
+## The program
 
 Anteater Formula Racing is UC Irvine's 45-member Formula SAE team, designing and
 building a formula-style race car from scratch every season to compete against
@@ -105,7 +101,7 @@ overall and 10th in acceleration &mdash; the program's first one-year-build car
 to ever make it to competition, pass technical inspection on the first attempt,
 and compete in every single event.
 
-## My Role
+## My role
 
 I'm the Chassis Lead, running a 6-person subteam responsible for the frame's
 design, analysis, manufacturing, and fixturing. Last season I was the
@@ -123,7 +119,7 @@ slide; the highlights are below.
 
 {% include figure.html src="/assets/images/fsae-spectre-cad-iso.jpg" caption="The 2026&ndash;27 chassis (Spectre) in CAD: 4130 chromoly, 83.2&nbsp;in long, with a 38.5&nbsp;in main hoop and a raised square-tube front bulkhead." %}
 
-## Design Targets
+## Design targets
 
 Going into this season, the subteam's approach was to build off last year's
 design but question every decision in it &mdash; not because it was wrong, but
@@ -146,7 +142,7 @@ The design came in at 59.8&nbsp;lb in CAD, and the finished frame weighs
 did most of the work there: chromoly's higher yield strength let us run thinner
 walls while holding the same structural targets.
 
-### Where the Torsional Rigidity Target Came From
+### Where the torsional rigidity target came from
 
 There's no agreed-upon "ideal" TR for an FSAE chassis &mdash; some teams aim
 for 1,500&nbsp;N&middot;m/deg, some 2,000, and a common rule of thumb is
@@ -169,7 +165,9 @@ between the front and rear suspension:
 Spectre lands at **1,473&nbsp;ft&middot;lbf/deg** in FEA &mdash; inside that
 window and 43% stiffer than last season's chassis.
 
-## Getting the Simulation Right
+{% include tr-chart.html %}
+
+## Getting the simulation right
 
 The first thing we found when we re-ran last year's model was that its
 reported TR was wrong. It had been published as 2,300&nbsp;N&middot;m/deg
@@ -194,9 +192,9 @@ percentages are apples to apples.
 
 {% include figure.html src="/assets/images/fsae-spectre-fea-axial.jpg" caption="Axial force in every member of Spectre under the torsional rigidity load case (ANSYS Mechanical, 1D beam model)." %}
 
-## Design Decisions
+## Design decisions
 
-### Loading the Engine as a Structural Member
+### Loading the engine as a structural member
 
 The engine mounts had been carried over for several cars: a side-by-side
 hanging layout that held the engine in the frame but didn't let it carry any
@@ -214,7 +212,7 @@ chassis from 1,235&nbsp;ft&middot;lbf/deg without the engine to 1,473 with it.
 
 {% include figure.html src="/assets/images/fsae-spectre-engine-mounts-cad.jpg" caption="The engine packaged in the new mount layout, loaded through the lower front mounts and the differential carrier." %}
 
-### Trade Studies
+### Trade studies
 
 Most of the remaining geometry was decided by running alternatives side by
 side in the same model:
@@ -243,7 +241,7 @@ the new rules template added a neck), and a three-piece bottom tube instead
 of a single five-bend tube &mdash; about a pound lighter, easier to keep
 rules-compliant, and free of the 1&deg; tolerance stack-up from CNC bending.
 
-### Front Bulkhead
+### Front bulkhead
 
 We started the season designing toward a bolted aluminum crossmemberless
 front bulkhead &mdash; removing a member the rules require unless you can
@@ -301,7 +299,7 @@ opened.
 
 {% include figure.html src="/assets/images/fsae-spectre-weld-closeup.jpg" src2="/assets/images/fsae-spectre-welding-node.jpg" caption="A finished node on the fixture (left) and welding a cluster where several tubes meet (right)." %}
 
-## Validating Torsional Rigidity Physically
+## Validating torsional rigidity physically
 
 TR shouldn't only be a simulation number &mdash; we want to measure it on the
 real car. We built a first-generation tester that applies a controlled twist
@@ -317,7 +315,7 @@ manufacturing allowance in our TR target with a measured number.
 
 {% include figure.html src="/assets/images/fsae-tr-tester-v1-photo.jpg" src2="/assets/images/fsae-tr-tester-v2-cad.jpg" landscape="true" caption="Left: last season's car on the first-generation TR tester. Right: CAD of the second-generation tester." %}
 
-## Beyond the Chassis: Brakes &amp; Powertrain
+## Beyond the chassis: brakes &amp; powertrain
 
 I manufactured almost the entire pedal box myself, running all of the CNC CAM
 programming for it and machining it on the HAAS to &plusmn;0.003&Prime;
@@ -336,7 +334,7 @@ performance &mdash; that'll be built and welded once the design is locked.
 
 {% include figure.html src="/assets/images/fsae-intake-manifold-closeup.jpg" src2="/assets/images/fsae-exhaust-system.jpg" landscape="true" caption="The 3D-printed intake manifold on the engine (left) and the exhaust system I manufactured (right)." %}
 
-## How I Lead the Team
+## How I lead the team
 
 Leading chassis is different from leading most other FSAE subteams, because
 the chassis is fundamentally one connected structure rather than a set of
@@ -353,7 +351,7 @@ grinder.
 
 {% include figure.html src="/assets/images/fsae-spectre-team-fixture.jpg" src2="/assets/images/fsae-spectre-welding-through-fixture.jpg" caption="The team with the frame on the fixture (left), and welding through the fixture towers (right)." %}
 
-### Current Research: Bonding Carbon Fiber to Steel Tubing
+### Current research: bonding carbon fiber to steel tubing
 
 Beyond this season's chassis, I'm leading research into bonding carbon fiber
 to the steel chassis tubing, with the goal of pushing torsional rigidity
@@ -364,7 +362,7 @@ monocoque. This is early-stage research only: we're still working through
 bonding method and surface prep (adhesive selection, steel surface treatment,
 layup approach) and nothing has been implemented on an actual chassis yet.
 
-## Results &amp; What's Next
+## Results &amp; what's next
 
 The prior season's chassis helped move the team from 79th overall (no
 acceleration run) to 51st overall and 10th in acceleration at FSAE Michigan

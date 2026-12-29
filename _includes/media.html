@@ -1,0 +1,14 @@
+{%- comment -%}
+  Cropped photo or video.
+  Usage: {% include media.html src="/assets/images/a.jpg" alt="..." ratio="4 / 3" %}
+  Video: pass video="/assets/videos/a.mp4" and poster="/assets/images/a.jpg".
+{%- endcomment -%}
+<div class="media" style="aspect-ratio: {{ include.ratio | default: '4 / 3' }};">
+  {%- if include.video %}
+  <video controls preload="none" aria-label="{{ include.alt | strip_html | strip }}"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %}>
+    <source src="{{ include.video | relative_url }}" type="video/mp4">
+  </video>
+  {%- else %}
+  <img src="{{ include.src | relative_url }}" alt="{{ include.alt | strip_html | strip }}" loading="{{ include.loading | default: 'lazy' }}">
+  {%- endif %}
+</div>
