@@ -44,6 +44,28 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
+  // Mark the section being read in the page contents
+  var tocItems = [];
+  document.querySelectorAll('.toc a').forEach(function (a) {
+    var target = document.getElementById(a.getAttribute('href').slice(1));
+    if (target) { tocItems.push({ link: a, target: target }); }
+  });
+  if (tocItems.length) {
+    var markToc = function () {
+      var active = tocItems[0];
+      tocItems.forEach(function (item) {
+        if (item.target.getBoundingClientRect().top < 200) { active = item; }
+      });
+      tocItems.forEach(function (item) {
+        if (item === active) { item.link.setAttribute('aria-current', 'true'); }
+        else { item.link.removeAttribute('aria-current'); }
+      });
+    };
+    markToc();
+    window.addEventListener('scroll', markToc, { passive: true });
+    window.addEventListener('hashchange', markToc);
+  }
+
   // Escape closes the mobile menu
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && document.body.classList.contains('nav-open')) {
